@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "790448369577",
+    "project_id": "stayora-99b89",
+    "storage_bucket": "stayora-99b89.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:790448369577:android:bdd1ab1a9c540d445bdeb8",
+        "android_client_info": {
+          "package_name": "com.example.lab2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBa_A1uB6SpxbzbHEEiKGz_8BjdjVqhpMk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
